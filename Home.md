@@ -1,1 +1,3 @@
-Welcome to the sd-dynamic-thresholding wiki!
+(TODO: Info)
+
+[View usage tips here](Usage-Tips)
