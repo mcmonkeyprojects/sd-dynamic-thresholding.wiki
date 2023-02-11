@@ -3,7 +3,7 @@
 ### What Is A Scheduler
 
 - A scheduler changes your CFG Scale (or mimic scale) over time per step.
-- For example, with `Linear Up`, if you have `CFG Scale: 20` and `CFG Scale Minimum: 5` for 20 steps, step 1 will be ran with `CFG Scale: 3`, step 10 with `CFG Scale: 10.5` (`(20-5) * (10/20) + 5`) and Step 20 will be ran with `CFG Scale: 20`.
+- For example, with `Linear Up`, if you have `CFG Scale: 20` and `CFG Scale Minimum: 5` for 20 steps, step 1 will be ran with `CFG Scale: 5`, step 10 with `CFG Scale: 12.5` (`(20-5) * (10/20) + 5`) and Step 20 will be ran with `CFG Scale: 20`.
 
 ### The Schedulers
 
