@@ -14,7 +14,7 @@
 - `Constant` is effectively just disabled scheduling. Whatever your CFG Scale is, will be used throughout the render. This is how default SD runs normally.
 - `Half Cosine up` is a pretty nice curve, `Cosine Up` and `Linear Up` work well too, a bit more situationally.
     - Note that `Half` as the name implies only maxes out at half the specified scale value (so set your CFG scale extra high for this scheduler). All others go the exact scale value for the final step.
-- The `Down` schedulers are unlikely to be particularly useful in most cases.
+- The `Down` schedulers have potential use cases but the details still need to be explored and documented.
 - `Power Up` scheduler is very useful for refining small details, in combination with a very high CFG scale and a reasonable CFG minimum (it essentially runs at the minimum for most steps, then ramps up fast to the max for the last few steps, with the `Power Scheduler Value` controlling how fast it ramps up and for how many steps).
     - An example of valid input: `Steps: 3, Mimic scale: 8, Threshold percentile: 90, Mimic mode: Power Up, Mimic scale minimum: 2, CFG mode: Power Up, CFG scale minimum: 2.5, Power Scheduler Value: 10`.
     - Yep, that example said 3 steps! You're not gonna get a great image with just 3, but this is just to show how much can be achieved, compare normal SD vs The above settings:
