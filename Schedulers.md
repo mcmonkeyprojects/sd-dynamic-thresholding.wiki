@@ -5,6 +5,10 @@
 - A scheduler changes your CFG Scale (or mimic scale) over time per step.
 - For example, with `Linear Up`, if you have `CFG Scale: 20` and `CFG Scale Minimum: 5` for 20 steps, step 1 will be ran with `CFG Scale: 5`, step 10 with `CFG Scale: 12.5` and Step 20 will be ran with `CFG Scale: 20` (a smooth line increasing from 5 to 20).
 
+### Why Use A Scheduler
+
+- Different `CFG Scale` values have different effects at different step counts. For example, in the early steps, a too-high value will burn an image. In the final steps, extremely high values will just boost the detail without any burn. The `Power Up` scheduler maxes out this example by running at a low CFG Scale for most steps and then running at a super high one for the final steps, maximizing small details without damaging the overall image.
+
 ### The Schedulers
 
 - `Constant` is effectively just disabled scheduling. Whatever your CFG Scale is, will be used throughout the render. This is how default SD runs normally.
