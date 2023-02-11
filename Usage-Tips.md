@@ -24,3 +24,5 @@ Compensates for high CFG scales to make them work better, via **Scale Mimicking*
 - Can use [the infinite grid generator](https://github.com/mcmonkeyprojects/sd-infinity-grid-generator-script#supported-extensions) to make grids to compare settings.
 
 
+
+
