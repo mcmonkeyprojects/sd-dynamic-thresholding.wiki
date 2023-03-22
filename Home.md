@@ -49,6 +49,11 @@ Many SD users have already discovered that raising CFG Scale seems to get better
 
 Tweaking settings well has the potential to get better quality outputs than you can get without this extension. The detail improvements that are demonstrated above at low step counts, can also be done at high step counts to continue boosting the detail level that you'd already be getting from the higher step count even further.
 
+### What is or isn't it compatible with?
+
+- K-Diffusion samplers (Euler, DPM++, etc): Fully compatible.
+- Original SD samplers (DDIM, PLMS): Not yet compatible.
+- UniPC: compatible, though initial results aren't great.
 
 ### What does it do, in technical terms?
 
