@@ -1,5 +1,14 @@
 # Dynamic Thresholding Extension for Auto WebUI
 
+- [How do I use it?](#how-do-i-use-it)
+- [What Does It Do?](#what-does-it-do)
+    - [What does it do, TLDR](#what-does-it-do-tldr)
+    - [What can it do, in practical terms?](#what-can-it-do-in-practical-terms)
+- [Why Should I Use It?](#why-should-i-use-it)
+- [What is or isn't it compatible with?](#what-is-or-isnt-it-compatible-with)
+- [What does it do, in technical terms?](#what-does-it-do-in-technical-terms)
+- [Mac Users](#mac-users)
+
 ## How do I use it?
 
 Check info on the [Usage-Tips](Usage-Tips) page.
@@ -26,7 +35,7 @@ As a random quick example, the first thing I tried typing in while writing this 
 
 This is just the first thing I typed in, not cherrypicked. At scale 7 it doesn't represent all concepts well, at scale 15 it tries to but overburns - it gets saturated and then turns objects into what their oversaturated form looks like (the lasagna turned bright orange which became a bright orange towel instead of lasagna anymore). With Mimic=7 added, it retains the enhanced composition of Scale=15 but is able to undo that oversaturation and restore the lasagna into being lasagna.
 
-### C: Use CFGs as high as you like without destroying the image
+#### C: Use CFGs as high as you like without destroying the image
 
 The same example as above, but now with CFG Scale = 30. Normal SD just destroys the image entirely, but with the right DynThresh settings, it's able to come through clearly.
 
@@ -60,3 +69,7 @@ Tweaking settings well has the potential to get better quality outputs than you 
 (TODO)
 
 See also [Schedulers](Schedulers).
+
+# Mac Users
+
+See this thread here: [Mac error help](https://github.com/mcmonkeyprojects/sd-dynamic-thresholding/issues/15)
