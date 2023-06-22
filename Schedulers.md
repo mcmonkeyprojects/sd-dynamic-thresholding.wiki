@@ -15,7 +15,7 @@
 - `Half Cosine up` is a pretty nice curve, `Cosine Up` and `Linear Up` work well too, a bit more situationally.
     - Note that `Half` as the name implies only maxes out at half the specified scale value (so set your CFG scale extra high for this scheduler). All others go the exact scale value for the final step.
 - The `Down` schedulers have potential use cases but the details still need to be explored and documented.
-- `Linear Repeating` and `Cosine Repeating` both do repeated oscillations, based on the scheduler value as the number of repeats.
+- `Linear Repeating`, `Cosine Repeating`, and `Sawtooth` do repeated oscillations, based on the scheduler value as the number of repeats.
     - With `CFG Scale: 10, CFG scale minimum: 5, Steps: 10, CFG Mode: Linear Repeating, Scheduler Value: 2`, the CFG scales will be `10, 8, 6, 6, 8, 10, 8, 6, 6, 8`. As you can see, it starts high, then goes down, then back up, and repeat.
     - This is a new, experimental option that might improve quality in some cases - more testing is needed.
 - `Power Up` scheduler is very useful for refining small details, in combination with a very high CFG scale and a reasonable CFG minimum (it essentially runs at the minimum for most steps, then ramps up fast to the max for the last few steps, with the `Scheduler Value` controlling how fast it ramps up and for how many steps).
