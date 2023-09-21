@@ -1,4 +1,4 @@
-# Dynamic Thresholding Extension for Auto WebUI
+# Dynamic Thresholding Extension for Stable Diffusion
 
 - [How do I use it?](#how-do-i-use-it)
 - [What Does It Do?](#what-does-it-do)
